@@ -1,13 +1,12 @@
 # CAPSTONE PROJECT REPORT
 ## Linux System Administration & Automation Toolkit
 
-**Student Name:** ____________________  
-**Roll Number:** ____________________  
+**Student Name:** Sheetal  
+**Roll Number:** 2601940062  
 **Course:** MCA  
 **Semester:** I  
 **Course Code:** SECSE002  
 **Academic Year:** 2026-27  
-**Faculty:** ____________________
 
 ---
 
@@ -57,7 +56,6 @@ Document platform limitations such as WSL/systemd availability. Future improveme
 ## 7. Conclusion
 Summarize what you implemented, what you tested, and what you learned about Linux administration, Bash, automation, monitoring and error handling.
 
-## 8. Repository Reference
-**GitHub URL:** ____________________  
+## 8. Repository Reference 
 **Execution:** `bash dashboard.sh`  
 **Prerequisites:** Ubuntu/compatible Linux, Bash and listed command-line utilities.
