@@ -1,0 +1,6 @@
+2026-12-01 09:00:00 INFO System started
+2026-12-01 09:05:00 WARNING Disk usage is approaching threshold
+2026-12-01 09:07:00 ERROR Sample service failed to respond
+2026-12-01 09:10:00 INFO User login successful
+2026-12-01 09:12:00 warning Memory usage is high
+2026-12-01 09:15:00 error Sample test failure for demonstration
